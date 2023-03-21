@@ -2,6 +2,23 @@ Now that SimWrapper 2.0 is out the door, we are planning a more rigorous "Road M
 
 This document is a work in progress.
 
+## Roadmap
+
+- Introduction: set some specific goals for the project (not too many)
+
+  1. Support exploring all standard MATSim and ActivitySim outputs
+  2. Publish useful dashboards for any sort of transport simulation data/inputs/outputs
+  3. Allow comparison of scenarios as a first-order use case
+
+- Versions: major releases, feature updates, bugfixes
+
+- Upcoming features
+
+- How to contribute
+
+
+# Notes from various discussions
+
 ## 21 Mar 2023
 
 Billy is going to do a big bugfixing spree to try and get SW 2.x back into working shape; SFCTA and others have found a lot of bugs in the latest release.
