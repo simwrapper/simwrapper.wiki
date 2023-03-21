@@ -4,22 +4,20 @@ This document is a work in progress.
 
 ## Roadmap
 
-- Introduction: set some specific goals for the project (not too many)
+1. Introduction: set some specific goals for the project (not too many)
 
-  1. Support exploring all standard MATSim and ActivitySim outputs
-  2. Publish useful dashboards for any sort of transport simulation data/inputs/outputs
-  3. Allow comparison of scenarios as a first-order use case
+  - Support exploring all standard MATSim and ActivitySim outputs
+  - Publish useful dashboards for any sort of transport simulation data/inputs/outputs
+  - Allow comparison of scenarios as a first-order use case
 
-- Versions: major releases, feature updates, bugfixes
+2. Versions: major releases, feature updates, bugfixes
 
-- Upcoming features
+3. Upcoming features
 
-- How to contribute
+4. How to contribute
 
 
-## Notes from various discussions
-
-## 21 Mar 2023
+## Notes: 21 Mar 2023
 
 Billy is going to do a big bugfixing spree to try and get SW 2.x back into working shape; SFCTA and others have found a lot of bugs in the latest release.
 
@@ -41,7 +39,7 @@ Johanna and I had a discussion about the "filename-based" approach of SimWrapper
 - It might be possible to read the header or first lines of an XML file to augur its content type. Inefficient but better than filename-based? 
 - Drag/drop files into the file viewer to trigger this explore-mode? That's how VIA does it, but even VIA doesn't know what a file is until you tell it.
 
-## 14 Mar 2023
+## Notes: 14 Mar 2023
 
 To be addressed in the roadmap:
 
