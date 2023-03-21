@@ -2,6 +2,28 @@ Now that SimWrapper 2.0 is out the door, we are planning a more rigorous "Road M
 
 This document is a work in progress.
 
+## 21 Mar 2023
+
+Billy is going to do a big bugfixing spree to try and get SW 2.x back into working shape; SFCTA and others have found a lot of bugs in the latest release.
+
+Johanna and Friedrich are getting feedback from SHKs and staff (although lots of people are away on vacation right now). Some initial notes:
+
+Feedback so far includes:
+
+### Documentation & Examples
+
+- Documentation is incomplete and in some cases outdated.
+- We need better examples
+- Confusion about what files can be opened: network files MUST be be `output_network*` etc.
+
+### Filenames
+
+Johanna and I had a discussion about the "filename-based" approach of SimWrapper; this works great for us nerds, but end users are really not used to this. 
+
+- File name **extensions** usually specify what the type of a file is, but that just Does Not Work for us: all matsim outputs end in `.xml.gz` regardless of their content; likewise `.csv` files are CSVs, but what is actually inside them? Coordinates? Etc?
+- It might be possible to read the header or first lines of an XML file to augur its content type. Inefficient but better than filename-based? 
+- Drag/drop files into the file viewer to trigger this explore-mode? That's how VIA does it, but even VIA doesn't know what a file is until you tell it.
+
 ## 14 Mar 2023
 
 To be addressed in the roadmap:
