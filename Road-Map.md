@@ -6,7 +6,7 @@ This document is a work in progress.
 
 Billy is going to do a big bugfixing spree to try and get SW 2.x back into working shape; SFCTA and others have found a lot of bugs in the latest release.
 
-Johanna and Friedrich are getting feedback from SHKs and staff (although lots of people are away on vacation right now). Some initial notes:
+Johanna and Friedrich are getting feedback from SHKs and staff (although lots of people are away on vacation right now).
 
 Feedback so far includes:
 
