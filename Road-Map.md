@@ -17,7 +17,7 @@ This document is a work in progress.
 - How to contribute
 
 
-# Notes from various discussions
+## Notes from various discussions
 
 ## 21 Mar 2023
 
