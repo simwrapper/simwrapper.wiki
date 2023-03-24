@@ -2,9 +2,7 @@ Now that SimWrapper 2.0 is out the door, we are planning a more rigorous "Road M
 
 This document is a work in progress.
 
-## SimWrapper Roadmap
-
-### 1. Introduction: Project and Goals 
+## 1. Introduction: Project and Goals 
 
 There are many options for visualizing transport microsimulation inputs and outputs. SimWrapper aims to complement those options by providing a fully open-source, web-based solution. 
 
@@ -14,7 +12,7 @@ Project goals:
 - Publish useful **dashboards** locally or on the Internet which collate results into cohesive combinations of useful outputs
 - Allow **comparison of scenarios** as a first-order use case
 
-### 2. Versions: major releases, feature updates, bugfixes
+## 2. Versions: major releases, feature updates, bugfixes
 
 SimWrapper uses semantic versioning. Major releases have a new version number 2.x, 3.x, etc; while feature additions get point releases 2.1, 2.2, 2.3, and so on. Bug fixes and minor releases are subpoints, e.g. 2.1.1, 2.1.2, 2.1.3.
 
@@ -22,7 +20,7 @@ We strive to keep things backwards-compatible as much as possible; when configur
 
 The change log keeps a running tab of all changes released in the project.
 
-### 3. Upcoming features
+## 3. Upcoming features
 
 Features and bugfixes are usually collected into GitHub Milestones before release. Please file issues for bugfixes and to suggest things for future work!
 
@@ -34,7 +32,7 @@ The following features are planned for the near future. Note this is an open-sou
 More to come...
 
 
-### 4. How to contribute
+## 4. How to contribute
 
 The best way to contribute is to [file issues](https://github.com/simwrapper/simwrapper/issues) on the main SimWrapper repository. Code contributions also welcome!
 
