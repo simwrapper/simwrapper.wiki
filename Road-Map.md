@@ -24,11 +24,19 @@ The change log keeps a running tab of all changes released in the project.
 
 ### 3. Upcoming features
 
-more
+Features and bugfixes are usually collected into GitHub Milestones before release. Please file issues for bugfixes and to suggest things for future work!
+
+The following features are planned for the near future. Note this is an open-source project and we get things done when they get done... 
+
+- 2.x bugfix release: Version 2 had some regressions compared to release 1; we are trying to iron out the bugs as quickly as possible (see [milestone](https://github.com/simwrapper/simwrapper/milestone/5) )
+- Standard MATSim dashboard contrib: There is an R library for producing SimWrapper dashboard from MATSim runs but it is not widely used. This feature will create a Java-based contrib that can be added to standard MATSim configurations without extra languages or post-processing. (see [milestone](https://github.com/simwrapper/simwrapper/milestone/7) )
+
+More to come...
+
 
 ### 4. How to contribute
 
-more
+The best way to contribue is to [file issues](https://github.com/simwrapper/simwrapper/issues) on the main SimWrapper repository. Code contributions also welcome!
 
 ## Notes: 21 Mar 2023
 
