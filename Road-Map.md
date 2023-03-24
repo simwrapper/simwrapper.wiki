@@ -2,20 +2,33 @@ Now that SimWrapper 2.0 is out the door, we are planning a more rigorous "Road M
 
 This document is a work in progress.
 
-## Roadmap
+## SimWrapper Roadmap
 
-1. Introduction: set some specific goals for the project (not too many)
+### 1. Introduction: Project and Goals 
 
-  - Support exploring all standard MATSim and ActivitySim outputs
-  - Publish useful dashboards for any sort of transport simulation data/inputs/outputs
-  - Allow comparison of scenarios as a first-order use case
+There are many options for visualizing transport microsimulation inputs and outputs. SimWrapper aims to complement those options by providing a fully open-source, web-based solution. 
 
-2. Versions: major releases, feature updates, bugfixes
+Project goals:
 
-3. Upcoming features
+- Support **exploring** standard MATSim and ActivitySim outputs in an interactive way, whether those files are on a local machine or on server/cloud storage somewhere
+- Publish useful **dashboards** locally or on the Internet which collate results into cohesive combinations of useful outputs
+- Allow **comparison of scenarios** as a first-order use case
 
-4. How to contribute
+### 2. Versions: major releases, feature updates, bugfixes
 
+SimWrapper uses semantic versioning. Major releases have a new version number 2.x, 3.x, etc; while feature additions get point releases 2.1, 2.2, 2.3, and so on. Bug fixes and minor releases are subpoints, e.g. 2.1.1, 2.1.2, 2.1.3.
+
+We strive to keep things backwards-compatible as much as possible; when configuration APIs are "broken" we will do our best to minimize disruption!
+
+The change log keeps a running tab of all changes released in the project.
+
+### 3. Upcoming features
+
+more
+
+### 4. How to contribute
+
+more
 
 ## Notes: 21 Mar 2023
 
