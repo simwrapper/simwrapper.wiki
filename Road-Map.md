@@ -22,7 +22,7 @@ The change log keeps a running tab of all changes released in the project.
 
 ## 3. Upcoming features
 
-Features and bugfixes are usually collected into GitHub Milestones before release. Please file issues for bugfixes and to suggest things for future work!
+Features and bugfixes are usually collected into [GitHub Milestones](https://github.com/simwrapper/simwrapper/milestones) before release. Please file issues for bugfixes and to suggest ideas for future versions!
 
 The following features are planned for the near future. Note this is an open-source project and we get things done when they get done... 
 
