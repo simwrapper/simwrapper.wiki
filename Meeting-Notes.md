@@ -4,9 +4,9 @@ Goal: We want to create a clear roadmap of how Viz works at VSP and for MATSim g
 
 Agenda:
 
-**1) Current situation**
+### 1) Current situation**
 
-About creating dashboards:
+**About creating dashboards:**
 
 - R script creates a general dashboard, but it isn't very useful
 - Namav project (and others) have their own R scripts which use the MATSim-R library but do their own things
@@ -15,13 +15,13 @@ About creating dashboards:
 - KN also would like a general MATSim dashboard, and has asked for this many times over many years!
 - Non-VSP users of MATSim likely do not even know about MATSim-R
 
-About using SimWrapper generally:
+**About using SimWrapper generally:**
 
 - Configuration is inconsistent across plugins, docs are not great, and implementation is buggy
 - Interactive use is very difficult compared to desktop software; theoretically simple things e.g. dragging network files onto a map don't work, for example
   - (This would be a lot easier if MATSim outputs used the same file naming conventions as every other piece of software written since the 1970s: consistent file extensions which describe the file contents. So `*.network.xml.gz` better than `*-run5-2030.xml.gz` )
 
-About developing the product:
+**About developing the product:**
 
 - Billy as the Bottleneck In Chief
 - Development has always followed the needs of individual projects, instead of following a roadmap:
@@ -33,7 +33,7 @@ About developing the product:
 
 And yet, the promise is there and people want SimWrapper to be useful and to succeed. So how do we get there?
 
-**2) What would users like to see**
+### 2) What would users like to see
 
 
 
