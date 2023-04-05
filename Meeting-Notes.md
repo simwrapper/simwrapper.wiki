@@ -16,6 +16,7 @@ Goal: We want to create a clear roadmap of how Viz works at VSP and for MATSim b
 **About using SimWrapper generally:**
 
 - Configuration is inconsistent across plugins, docs are not great, and implementation is buggy
+- The plots are not labeled very explicitly -- what are we actually viewing when we look at "Mode Choice" etc. The details are hidden.
 - Interactive use is very difficult compared to desktop software; theoretically simple things e.g. dragging network files onto a map don't work, for example
 
 **About developing the product:**
