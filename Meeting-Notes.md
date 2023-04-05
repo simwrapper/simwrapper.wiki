@@ -2,7 +2,7 @@
 
 Goal: We want to create a clear roadmap of how Viz works at VSP and for MATSim beyond. Two clear use cases have emerged: curated project websites, and analysis of scenarios/runs during project development.
 
-### 1) Current situation**
+### 1) Current situation
 
 **About creating dashboards:**
 
