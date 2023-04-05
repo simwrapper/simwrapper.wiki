@@ -24,7 +24,12 @@ About using SimWrapper generally:
 About developing the product:
 
 - Billy as the Bottleneck In Chief
-- Development has always followed the needs of individual projects, instead of following a roadmap
+- Development has always followed the needs of individual projects, instead of following a roadmap:
+  - Original code from Covid-sim
+  - which was modified to support PAVE and AVOEV
+  - Then the SimWrapper general site was built with for Hamburg and KomoD:next specifically
+  - Then SFCTA/ActivitySim funded specific improvements to Shapefile and file management 
+- This "random walk" did not result in a clean implementation
 
 And yet, the promise is there and people want SimWrapper to be useful and to succeed. So how do we get there?
 
