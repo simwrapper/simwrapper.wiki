@@ -1,8 +1,6 @@
 ## Notes: 05 Apr 2023  Viz Roadmap Meeting
 
-Goal: We want to create a clear roadmap of how Viz works at VSP and for MATSim generally
-
-Agenda:
+Goal: We want to create a clear roadmap of how Viz works at VSP and for MATSim beyond. Two clear use cases have emerged: curated project websites, and analysis of scenarios/runs during project development.
 
 ### 1) Current situation**
 
@@ -35,6 +33,7 @@ And yet, the promise is there and people want SimWrapper to be useful and to suc
 
 ### 2) What would users like to see
 
+- ...
 
 
 ## Notes: 21 Mar 2023
