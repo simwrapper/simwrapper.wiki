@@ -1,3 +1,36 @@
+## Notes: 05 Apr 2023  Viz Roadmap Meeting
+
+Goal: We want to create a clear roadmap of how Viz works at VSP and for MATSim generally
+
+Agenda:
+
+**1) Current situation**
+
+About creating dashboards:
+
+- R script creates a general dashboard, but it isn't very useful
+- Namav project (and others) have their own R scripts which use the MATSim-R library but do their own things
+- Many people would like a Java-based MATSim Contrib which produces SimWrapper outputs "ready to go"
+- KN has previously warned to "never trust an analysis you didn't write yourself" hence no one uses the Analysis contrib
+- KN also would like a general MATSim dashboard, and has asked for this many times over many years!
+- Non-VSP users of MATSim likely do not even know about MATSim-R
+
+About using SimWrapper generally:
+
+- Configuration is inconsistent across plugins, docs are not great, and implementation is buggy
+- Interactive use is very difficult compared to desktop software; theoretically simple things e.g. dragging network files onto a map don't work, for example
+
+About developing the product:
+
+- Billy as the Bottleneck In Chief
+- Development has always followed the needs of individual projects, instead of following a roadmap
+
+And yet, the promise is there and people want SimWrapper to be useful and to succeed. So how do we get there?
+
+**2) What would users like to see**
+
+
+
 ## Notes: 21 Mar 2023
 
 Billy is going to do a big bugfixing spree to try and get SW 2.x back into working shape; SFCTA and others have found a lot of bugs in the latest release.
