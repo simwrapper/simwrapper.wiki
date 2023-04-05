@@ -36,10 +36,9 @@ And yet, the promise is there and people want SimWrapper to be useful and to suc
 - simwrapper folders and hierarchy of runs
 - outward facing vs... internal debugging
 
+### 3) Some next steps
 
-**Some next steps**
-
-1) The R library
+**1) The R library**
 
 - Someone (TBD) will refactor the MATSim-R code to produce a small set of useful simwrapper dashboard tabs
   - Moritz/Johanna/Tilmann?
@@ -47,14 +46,17 @@ And yet, the promise is there and people want SimWrapper to be useful and to suc
 - Clean up / prune the extraneous code
 - Consider splitting MATSim-R into an R library that people can use in the IDE interactively; and a simwrapper-dashboard creator
 
-1b) What about the MATSim SimWrapper Contrib
+**2) the MATSim SimWrapper Contrib**
 
-- There was not a lot of enthusiasm for this right now...
+- There was not a lot of enthusiasm for the contrib in the meeting, but Christian and Billy both agree this is still important. SimWrapper needs to be well-integrated with MATSim.
+- Thought experiment: if the core R SimWrapper library code is actually not that much code (and task 1 above will clean up it greatly), then the equivalent code in Java is also likely not going to be huge. And might be easier to integrate and easier to get uptake from the team! So this is still a worthy task.
+- Obviously projects can use the MATSim-R library too! For now, "yes to everything".
 
-2) File storage / layout / of runs
+**3) File storage / layout / of runs**
 
 - Existing runs on public-svn are not really simwrapper-ready
 - Not helpful for comparisons
+- Once we have a decent basic dashboard we will revisit this -- perhaps running the dashboard script on all the public-svn run folders, etc
 
 3) Comparison mode needs some real design
 
