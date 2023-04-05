@@ -33,7 +33,33 @@ And yet, the promise is there and people want SimWrapper to be useful and to suc
 
 ### 2) What would users like to see
 
-- ...
+- simwrapper folders and hierarchy of runs
+- outward facing vs... internal debugging
+
+
+**Some next steps**
+
+1) The R library
+
+- Someone (TBD) will refactor the MATSim-R code to produce a small set of useful simwrapper dashboard tabs
+  - Moritz/Johanna/Tilmann?
+- That should be based on the example bar/line/area charts that are already there
+- Clean up / prune the extraneous code
+- Consider splitting MATSim-R into an R library that people can use in the IDE interactively; and a simwrapper-dashboard creator
+
+1b) What about the MATSim SimWrapper Contrib
+
+- There was not a lot of enthusiasm for this right now...
+
+2) File storage / layout / of runs
+
+- Existing runs on public-svn are not really simwrapper-ready
+- Not helpful for comparisons
+
+3) Comparison mode needs some real design
+
+- Let's save this for the next meeting
+
 
 
 ## Notes: 21 Mar 2023
