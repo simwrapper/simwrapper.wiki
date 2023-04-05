@@ -19,6 +19,7 @@ About using SimWrapper generally:
 
 - Configuration is inconsistent across plugins, docs are not great, and implementation is buggy
 - Interactive use is very difficult compared to desktop software; theoretically simple things e.g. dragging network files onto a map don't work, for example
+  - (This would be a lot easier if MATSim outputs used the same file naming conventions as every other piece of software written since the 1970s: consistent file extensions which describe the file contents. So `*.network.xml.gz` better than `*-run5-2030.xml.gz` )
 
 About developing the product:
 
