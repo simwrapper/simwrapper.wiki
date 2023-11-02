@@ -30,8 +30,12 @@ The primary goal of SimWrapper 3.x is to revamp the user interface (UI) to make 
 ## Quickstart mode
 
 - Start with an empty map. 
-- Load shapefiles, networks, etc
-- Eventually add other things (layers...)
+  - Load shapefiles, networks, etc
+  - Eventually add other things (layers...)
+- Or start with an empty dashboard!
+  - lay out panels, choose panel types
+  - side-by-side YAML editor?
+
 
 ## Documentation
 
