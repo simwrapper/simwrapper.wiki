@@ -14,8 +14,7 @@ The primary goal of SimWrapper 3.x is to revamp the user interface (UI) to make 
   - Breadcrumbs exist but are currently hidden in the little-used "files" leftside panel. This should be in the top header instead.
 - Dump the Files Panel and replace with something more useful:
   - for exploration mode, perhaps a command palette: new dashboard, favorites, etc... talk to users
-  - for curated external websites, a curated Scenario Selector Panel a.k.a. PAVE project
-   
+  - for curated external websites, a curated Scenario Selector Panel a.k.a. PAVE project   
 - Better page titles for file management and dashboard headings
 - Improve discoverability of split-screen capability
 - Share button
