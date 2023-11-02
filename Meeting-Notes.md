@@ -1,3 +1,15 @@
+## Notes: 31 Oct 2023  User feedback session with Johanna
+
+- Navigation is not great. Need home, way to get back. PAVE has scenarios along the top and detail picker on the left like Covid-sim. 
+  - Having a configurable top-bar would be nice
+- Panels all run together, the top borders don't separate things enough. Visually overwhelming
+- Use color and contrast instead of underlines to delineate separate panels
+  - But Billy notes KN's dashboard with several one-column CSV outputs in his BENE dashboard. Make sure that doesn't get broken
+- PAVE carousel: to better wrangle the wall of twenty pie charts. Perhaps with left-side picker instead of next/prev buttons
+- KPI panel: PAVE did this, can we combine panels in an uber-panel? With a joint heading?
+- Full-page mode instead of scrollable main content panel. As an option.
+
+
 ## Notes: 05 Apr 2023  Viz Roadmap Meeting
 
 Goal: We want to create a clear roadmap of how Viz works at VSP and for MATSim beyond. Two clear use cases have emerged: curated project websites, and analysis of scenarios/runs during project development.
